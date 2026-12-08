@@ -87,6 +87,7 @@ This repository is actively maintained and welcomes contributions from the commu
 |RAGAS: Automated Evaluation of Retrieval Augmented Generation|[[pdf]](http://arxiv.org/pdf/2309.15217v1)|2023.09|[[ragas]](https://github.com/explodinggradients/ragas) ![](https://img.shields.io/github/stars/explodinggradients/ragas.svg?style=social)|⭐️|
 |CharacterBox: Evaluating the Role-Playing Capabilities of LLMs in Text-Based Virtual Worlds|[[pdf]](http://arxiv.org/pdf/2412.05631v1)|2024.12|⚠️|⭐️|
 |🔥RAGEval: Scenario Specific RAG Evaluation Dataset Generation Framework|[[pdf]](http://arxiv.org/pdf/2408.01262v4)|2024.08|[[RAGEval]](https://github.com/OpenBMB/RAGEval) ![](https://img.shields.io/github/stars/OpenBMB/RAGEval.svg?style=social)|⭐️⭐️|
+|Over-Searching in Search-Augmented Large Language Models|[[pdf]](https://arxiv.org/pdf/2601.05503)|2026.01|[[ml-over-searching]](https://github.com/apple/ml-over-searching) ![](https://img.shields.io/github/stars/apple/ml-over-searching.svg?style=social)|⭐️|
 
 ## 📚 Tutorials & Blogs
 
