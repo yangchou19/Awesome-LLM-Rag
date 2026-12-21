@@ -130,6 +130,7 @@ This repository is actively maintained and welcomes contributions from the commu
 |[Kiln](https://github.com/Kiln-AI/Kiln)|Drag-and-drop app for production-ready RAG systems|• Build full RAG pipelines in minutes<br>• Built-in evals, agents, tool-calling<br>• Synthetic data + fine-tuning support<br>|![](https://img.shields.io/github/stars/Kiln-AI/Kiln.svg?style=social)|
 |[Ragatouille](https://github.com/bclavie/ragatouille)|RAG experimentation toolkit|• Research focused<br>• Advanced RAG features<br>• Flexible architecture|• Early stage<br>• Less documentation|![](https://img.shields.io/github/stars/bclavie/ragatouille.svg?style=social)|
 |[Retrieval Lab](https://github.com/DeepakDevLabs18/retrieval-lab)|BM25 retrieval debugger|• Side-by-side chunk and top-K comparison<br>• Local browser demo and CLI regression checks|• Lexical matching only<br>• Single-document tests|![](https://img.shields.io/github/stars/DeepakDevLabs18/retrieval-lab.svg?style=social)|
+| [ReMynd](https://remyndai.com) | Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. | macOS | - | - |
 
 
 ## 🤝 Contributing
