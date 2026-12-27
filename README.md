@@ -130,7 +130,7 @@ This repository is actively maintained and welcomes contributions from the commu
 |[Kiln](https://github.com/Kiln-AI/Kiln)|Drag-and-drop app for production-ready RAG systems|• Build full RAG pipelines in minutes<br>• Built-in evals, agents, tool-calling<br>• Synthetic data + fine-tuning support<br>|![](https://img.shields.io/github/stars/Kiln-AI/Kiln.svg?style=social)|
 |[Ragatouille](https://github.com/bclavie/ragatouille)|RAG experimentation toolkit|• Research focused<br>• Advanced RAG features<br>• Flexible architecture|• Early stage<br>• Less documentation|![](https://img.shields.io/github/stars/bclavie/ragatouille.svg?style=social)|
 |[Retrieval Lab](https://github.com/DeepakDevLabs18/retrieval-lab)|BM25 retrieval debugger|• Side-by-side chunk and top-K comparison<br>• Local browser demo and CLI regression checks|• Lexical matching only<br>• Single-document tests|![](https://img.shields.io/github/stars/DeepakDevLabs18/retrieval-lab.svg?style=social)|
-
+|[Advanced Hybrid RAG](https://github.com/ShashankS1011/advanced-hybrid-rag)|Document question answering with hybrid BM25 and vector retrieval|• Cross encoder reranking and page level citations<br>• Streamlit interface and FastAPI service with evaluation tools|• Small community<br>• Model provider setup required|![](https://img.shields.io/github/stars/ShashankS1011/advanced-hybrid-rag.svg?style=social)| 
 
 ## 🤝 Contributing
 
